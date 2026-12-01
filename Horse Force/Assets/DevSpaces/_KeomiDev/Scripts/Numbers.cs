@@ -15,6 +15,6 @@ public class Numbers : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        number.text = ( Mathf.Clamp(( 5 - atkref.GetCooldown()),0,10)).ToString();
+        number.text = ( Mathf.Clamp(( 5 - atkref.GetCooldown()),0,10)).ToString() + "\nSwipes";
     }
 }

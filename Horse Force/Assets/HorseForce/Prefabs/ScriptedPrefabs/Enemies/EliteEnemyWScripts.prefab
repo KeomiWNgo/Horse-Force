@@ -119,8 +119,8 @@ MonoBehaviour:
   playerHealth: {fileID: 0}
   damagePerTick: 20
   damageInterval: 2
-  enemyHealth: 400
-  enemyMax: 0
+  enemyHealth: 200
+  enemyMax: 200
   healthMod: 0
   attackMod: 0
   manager: {fileID: 0}
