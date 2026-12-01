@@ -1079,7 +1079,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageFlash
   flashImage: {fileID: 191262750}
-  flashColor: {r: 1, g: 0.17973809, b: 0, a: 0.3137255}
+  flashColor: {r: 1, g: 0.17973809, b: 0, a: 0.16470589}
   flashDuration: 0.25
 --- !u!114 &191262750
 MonoBehaviour:
