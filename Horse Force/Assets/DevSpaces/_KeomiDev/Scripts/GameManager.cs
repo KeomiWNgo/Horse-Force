@@ -26,6 +26,8 @@ public class GameManager : MonoBehaviour
 
     public Health[] objsWHealth;
 
+
+    private int money;
     // private DataSaverJSON datasaver;
 
     #endregion
@@ -225,6 +227,13 @@ public class GameManager : MonoBehaviour
         waitingForEnemyDeath = true;
         Debug.Log("Enemy Spawned!");
 
+
+        // THIS LINE GIVES THE PLAYER MONEY AND THE NEXT SAVES IT
+
+        UpdateMoney();
+        PlayerPrefs.SetInt("Money", money);
+
+
         return true;
     }
 
@@ -269,6 +278,10 @@ public class GameManager : MonoBehaviour
         {
             setHighscore(endScore);
         }
+
+        UpdateMoney();
+
+        PlayerPrefs.SetInt("Money", money);
 
         PlayerPrefs.SetInt("HighScore", highScore);
         PlayerPrefs.Save();
@@ -388,5 +401,12 @@ public class GameManager : MonoBehaviour
     {
         return endScore;
     }
+
+    public void UpdateMoney()
+    {
+
+        money = endScore / 10;
+    }
+
 
 }
