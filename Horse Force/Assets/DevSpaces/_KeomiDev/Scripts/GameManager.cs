@@ -86,7 +86,7 @@ public class GameManager : MonoBehaviour
         board.ClearBoard();
 
         highScore = PlayerPrefs.GetInt("HighScore");
-
+        money = PlayerPrefs.GetInt("money");
 
         board.CreateTile();
         board.CreateTile();
@@ -281,8 +281,8 @@ public class GameManager : MonoBehaviour
 
         UpdateMoney();
 
-        PlayerPrefs.SetInt("Money", money);
-
+        PlayerPrefs.SetInt("money", money);
+        Debug.Log(money);
         PlayerPrefs.SetInt("HighScore", highScore);
         PlayerPrefs.Save();
 
