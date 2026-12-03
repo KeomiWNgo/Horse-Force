@@ -7,9 +7,6 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SocialPlatforms.Impl;
 
-
-
-
 public class Board : MonoBehaviour
 {
 
@@ -37,6 +34,9 @@ public class Board : MonoBehaviour
 
     #endregion
 
+    private AudioSource swipeSound;
+    public AudioClip mergeSound;
+
     private void Awake()
     {
         atkButton = FindAnyObjectByType<AttackButton>();
@@ -45,9 +45,8 @@ public class Board : MonoBehaviour
         gameManager = FindAnyObjectByType<GameManager>();
         swipeDetection = FindAnyObjectByType<SwipeDetection>();
 
-
-
-
+        swipeSound = GetComponent<AudioSource>();
+        
     }
 
     private void OnEnable()
@@ -94,14 +93,13 @@ public class Board : MonoBehaviour
 
 
 
-    // This portion is the delagate funtion form detect swipe that takes the swipe detection and call [Movetiles function] and provides start and increments based on direction
+    // This portion is the delagate funtion form detect swipe that takes the swipe detection and call [Movetiles function]
+    // and provides start and increments based on direction
     private void InputReceived(Vector2Int direction)
     {
 
         if (!waiting)
         {
-
-
             if (direction == Vector2.up)
             {
                 MoveTiles(direction, 0, 1, 1, 1);
@@ -168,10 +166,12 @@ public class Board : MonoBehaviour
 
         while (adjacentCell != null)
         {
+            swipeSound.Play();
             if (adjacentCell.occupied)
             {
                 if (CanMerge(tile, adjacentCell.tile))
                 {
+                    swipeSound.PlayOneShot(mergeSound, 1.0f);
                     Merge(tile, adjacentCell.tile);
                     return true;
                 }
@@ -193,9 +193,6 @@ public class Board : MonoBehaviour
         return false;
     }
 
-
-
-
     // this is called apon merging
     private void Merge(Tile a, Tile b)
     {
@@ -209,9 +206,6 @@ public class Board : MonoBehaviour
         b.Mat2Change.material.color = b.state.platformColor;
         b.childTMP.text = b.number.ToString();
         StartCoroutine(Mergefeedback(b.transform.localScale, b));
-
-
-
     }
 
     private int IndexOf(TileState state)
@@ -222,13 +216,8 @@ public class Board : MonoBehaviour
             {
                 return i;
             }
-
-
         }
-
-
         return -1;
-
     }
 
 
@@ -240,9 +229,7 @@ public class Board : MonoBehaviour
     /// <returns></returns>
     private bool CanMerge(Tile a, Tile b)
     {
-
         return a.number == b.number && !b.locked;
-
     }
 
 
@@ -251,7 +238,6 @@ public class Board : MonoBehaviour
     //Calculates the score and the attack value
     public int ScoreCalc()
     {
-
         toSend = 0;
 
         for (int i = 0; i < tiles.Count; i++)
@@ -263,13 +249,7 @@ public class Board : MonoBehaviour
 
 
         return toSend;
-
     }
-
-
-
-
-
     private IEnumerator Mergefeedback(Vector3 start, Tile tiletochange)
     {
         float elapsed = 0f;
@@ -295,7 +275,7 @@ public class Board : MonoBehaviour
 
             yield return null;
         }
-
+        
     }
 
 
