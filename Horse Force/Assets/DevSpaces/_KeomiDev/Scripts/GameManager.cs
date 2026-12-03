@@ -30,6 +30,9 @@ public class GameManager : MonoBehaviour
     private int money;
     // private DataSaverJSON datasaver;
 
+
+    private Multiplying multiply;
+
     #endregion
 
     //wavesystem vars
@@ -229,6 +232,7 @@ public class GameManager : MonoBehaviour
 
 
         // THIS LINE GIVES THE PLAYER MONEY AND THE NEXT SAVES IT
+        PlayerPrefs.SetInt("EndScore", endScore);
 
         UpdateMoney();
         PlayerPrefs.SetInt("Money", money);
@@ -280,6 +284,7 @@ public class GameManager : MonoBehaviour
         }
 
         UpdateMoney();
+        PlayerPrefs.SetInt("EndScore", endScore);
 
         PlayerPrefs.SetInt("money", money);
         Debug.Log(money);
@@ -309,8 +314,8 @@ public class GameManager : MonoBehaviour
 
 
 
-     
 
+        multiply = FindAnyObjectByType<Multiplying>();
 
        // datasaver = FindAnyObjectByType<DataSaverJSON>();
 
@@ -405,7 +410,7 @@ public class GameManager : MonoBehaviour
     public void UpdateMoney()
     {
 
-        money = endScore / 10;
+        money = endScore / 5;
     }
 
 
