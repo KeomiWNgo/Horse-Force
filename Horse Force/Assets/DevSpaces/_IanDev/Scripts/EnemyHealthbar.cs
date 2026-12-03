@@ -46,6 +46,6 @@ public class EnemyHealthbar : MonoBehaviour
             return;
 
         objHealthBar.value = objHealth.enemyHealth;
-        HealthV.text = objHealth.enemyHealth.ToString();
+        HealthV.text = "Enemy Health: " + objHealth.enemyHealth.ToString();
     }
 }
