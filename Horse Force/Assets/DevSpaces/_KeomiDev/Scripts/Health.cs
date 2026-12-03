@@ -1,4 +1,6 @@
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class Health : MonoBehaviour
 {
@@ -19,14 +21,21 @@ public class Health : MonoBehaviour
     [SerializeField]
     public int maxhealth;
     public int currhealth { get;  set; }
+    private int healthMult;
+    private int defMult; 
 
     #endregion
     public DamageFlash damageFlash;
+
+    private void Awake()
+    {
+        healthMult = PlayerPrefs.GetInt("health");
+        defMult = PlayerPrefs.GetInt("def");
+    }
     void Start()
     {
+        maxhealth = maxhealth + (healthMult * 20);
         currhealth = maxhealth;
-
-        
     }
 
     // Update is called once per frame
@@ -40,7 +49,8 @@ public class Health : MonoBehaviour
 
     public void TakeDamage(int damageAmount)
     {
-        currhealth -= damageAmount;
+        currhealth -= damageAmount / (defMult * 2);
+        if (damageAmount < 1) damageAmount = 1;
         Debug.Log("Player took damage! Current health: " + currhealth);
         if (damageFlash != null )
         {
