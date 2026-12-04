@@ -13,7 +13,8 @@ public class EnemyBehaviour : MonoBehaviour
     public int healthMod;
     public int attackMod;
     public Shielding manager;
-
+    private AudioSource audioManager;
+    public AudioClip shield;
     private GameManager waveManager;
     private bool isDead = false;
 
@@ -28,6 +29,7 @@ public class EnemyBehaviour : MonoBehaviour
 
         enemyMax += healthMod; // Add any additional modifiers
         damagePerTick += attackMod; // Add any additional modifiers
+        audioManager = GetComponent<AudioSource>();
     }
 
 
@@ -63,10 +65,12 @@ public class EnemyBehaviour : MonoBehaviour
             {
                 manager.isShielded = false;
                 Debug.Log("Damage Negated!");
+                audioManager.PlayOneShot(shield, 0.5f);
             }
             else
             {
                 playerHealth.TakeDamage(damagePerTick);
+                audioManager.Play();
             }
         }
     }

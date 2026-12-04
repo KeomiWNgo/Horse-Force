@@ -49,7 +49,9 @@ public class Health : MonoBehaviour
 
     public void TakeDamage(int damageAmount)
     {
-        currhealth -= damageAmount / (defMult * 2);
+        defMult = defMult / 2;
+        if (defMult < 1) defMult = 1;
+        currhealth -= damageAmount / defMult;
         if (damageAmount < 1) damageAmount = 1;
         Debug.Log("Player took damage! Current health: " + currhealth);
         if (damageFlash != null )
