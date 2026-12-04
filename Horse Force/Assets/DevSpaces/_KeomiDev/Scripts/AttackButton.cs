@@ -21,6 +21,7 @@ public class AttackButton : MonoBehaviour
     public int healAmount;
     public int coolThresh;
     private AudioSource attackSound;
+    private int attackMult;
 
     private void Awake()
     {
@@ -28,6 +29,13 @@ public class AttackButton : MonoBehaviour
         board = FindAnyObjectByType<Board>();
         cooldown = 0;
         attackSound = GetComponent<AudioSource>();
+        attackMult = PlayerPrefs.GetInt("atk");
+    }
+
+    private void Start()
+    {
+        attackMult = (attackMult * 1) + 1;
+        if (attackMult < 1) attackMult = 1;
     }
 
     public int GetCooldown() 
