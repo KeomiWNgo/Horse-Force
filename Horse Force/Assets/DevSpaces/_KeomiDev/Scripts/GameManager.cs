@@ -44,7 +44,7 @@ public class GameManager : MonoBehaviour
     public GameObject bossPrefab;
     public Transform spawnPoint;
 
-    public float timeBetweenWaves = 3f;
+    public float timeBetweenWaves = 5f;
 
     private int currentWave = 1;
     private int enemiesPerWave = 5;
