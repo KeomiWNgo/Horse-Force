@@ -20,12 +20,22 @@ public class AttackButton : MonoBehaviour
     private int cooldown;
     public int healAmount;
     public int coolThresh;
+    private AudioSource attackSound;
+    private int attackMult;
 
     private void Awake()
     {
         swipeDetection = FindAnyObjectByType<SwipeDetection>();
         board = FindAnyObjectByType<Board>();
         cooldown = 0;
+        attackSound = GetComponent<AudioSource>();
+        attackMult = PlayerPrefs.GetInt("atk");
+    }
+
+    private void Start()
+    {
+        attackMult = (attackMult * 1) + 1;
+        if (attackMult < 1) attackMult = 1;
     }
 
     public int GetCooldown() 
@@ -60,7 +70,7 @@ public class AttackButton : MonoBehaviour
              }*/
             atkTotal = board.ScoreCalc();
             healAmount = atkTotal / 4;
-
+            attackSound.Play();
             Debug.Log(atkTotal);
 
             board.ClearBoard();

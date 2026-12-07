@@ -415,10 +415,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: 100}
-  m_SizeDelta: {x: 1000, y: 1}
+  m_AnchorMin: {x: 0.0783889, y: 0.03976166}
+  m_AnchorMax: {x: 0.9163056, y: 0.5286762}
+  m_AnchoredPosition: {x: 3, y: 758}
+  m_SizeDelta: {x: -209, y: -1511}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &121637593
 MonoBehaviour:
@@ -627,11 +627,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: 800}
-  m_SizeDelta: {x: 1000, y: 1}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0.06658334, y: 0.4216477}
+  m_AnchorMax: {x: 0.92538893, y: 0.7743524}
+  m_AnchoredPosition: {x: 5.5, y: -11}
+  m_SizeDelta: {x: -237, y: -1086}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &213362439
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -798,8 +798,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -993,10 +993,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: 200}
-  m_SizeDelta: {x: 1000, y: 1}
+  m_AnchorMin: {x: 0.085305564, y: 0.069199495}
+  m_AnchorMax: {x: 0.92538893, y: 0.5648575}
+  m_AnchoredPosition: {x: -2, y: 765.5}
+  m_SizeDelta: {x: -210, y: -1528}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &602419070
 MonoBehaviour:
@@ -1263,10 +1263,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: 400}
-  m_SizeDelta: {x: 1000, y: 1}
+  m_AnchorMin: {x: 0.085305564, y: 0.13100001}
+  m_AnchorMax: {x: 0.92538893, y: 0.6256762}
+  m_AnchoredPosition: {x: -2, y: 775}
+  m_SizeDelta: {x: -210, y: -1525}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &842802247
 MonoBehaviour:
@@ -1537,10 +1537,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: -300}
-  m_SizeDelta: {x: 1000, y: 1}
+  m_AnchorMin: {x: 0.0783889, y: 0.07535234}
+  m_AnchorMax: {x: 0.9163056, y: 0.3997047}
+  m_AnchoredPosition: {x: 8.5, y: 509.5}
+  m_SizeDelta: {x: -207, y: -1004}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &994310636
 MonoBehaviour:
@@ -1562,7 +1562,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: (MUSIC USED)
+  m_text: Pixabay
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0bc748cd509847a4d8fe4e7d57c73eb9, type: 2}
   m_sharedMaterial: {fileID: 5239058938772647564, guid: 0bc748cd509847a4d8fe4e7d57c73eb9, type: 2}
@@ -1628,7 +1628,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -106.091125, y: 0, z: -103.57715, w: -1518.2888}
+  m_margin: {x: -106.091125, y: 0, z: -103.57715, w: -1253.2456}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1944,10 +1944,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: -400}
-  m_SizeDelta: {x: 1000, y: 1}
+  m_AnchorMin: {x: 0.0783889, y: 0.011658031}
+  m_AnchorMax: {x: 0.9163056, y: 0.37226683}
+  m_AnchoredPosition: {x: 10, y: 551.5}
+  m_SizeDelta: {x: -206, y: -1116}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1596858993
 MonoBehaviour:
@@ -2035,7 +2035,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -106.091125, y: 0, z: -103.57715, w: -1518.2888}
+  m_margin: {x: -106.091125, y: 0, z: -103.57715, w: -1122.0426}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -2081,10 +2081,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -500}
-  m_SizeDelta: {x: 900, y: 500}
+  m_AnchorMin: {x: 0.19611113, y: 0.7743524}
+  m_AnchorMax: {x: 0.8115001, y: 0.92938083}
+  m_AnchoredPosition: {x: -5.5, y: 15}
+  m_SizeDelta: {x: 13, y: 21}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1610261724
 MonoBehaviour:
@@ -2106,7 +2106,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The Team
+  m_text: 'Created by Horsing Around
+
+
+    Distributed by Chico State Game Studios'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0bc748cd509847a4d8fe4e7d57c73eb9, type: 2}
   m_sharedMaterial: {fileID: 5239058938772647564, guid: 0bc748cd509847a4d8fe4e7d57c73eb9, type: 2}
@@ -2133,8 +2136,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 50
+  m_fontSizeBase: 50
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2434,10 +2437,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: 500}
-  m_SizeDelta: {x: 1000, y: 1}
+  m_AnchorMin: {x: 0.0783889, y: 0.16938083}
+  m_AnchorMax: {x: 0.9163056, y: 0.66200006}
+  m_AnchoredPosition: {x: 10, y: 761}
+  m_SizeDelta: {x: -208, y: -1517}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1767333683
 MonoBehaviour:
@@ -2539,6 +2542,231 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1767333681}
   m_CullTransparentMesh: 1
+--- !u!1 &1786640031
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1786640037}
+  - component: {fileID: 1786640036}
+  - component: {fileID: 1786640035}
+  - component: {fileID: 1786640034}
+  - component: {fileID: 1786640033}
+  - component: {fileID: 1786640032}
+  m_Layer: 0
+  m_Name: TheAudioCube
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1786640032
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1786640031}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 0.353
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1786640033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1786640031}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b36cea5b9094ef748ae7f0f1e149e9ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioPlayer
+  source: {fileID: 1786640032}
+  clip: {fileID: 8300000, guid: 0ef65af6cd8e89540abbf192635a3d34, type: 3}
+--- !u!65 &1786640034
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1786640031}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1786640035
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1786640031}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1786640036
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1786640031}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &1786640037
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1786640031}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 246, y: -0, z: 124.6}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1850140286
 GameObject:
   m_ObjectHideFlags: 0
@@ -2571,10 +2799,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: 700}
-  m_SizeDelta: {x: 1000, y: 1}
+  m_AnchorMin: {x: 0.085305564, y: 0.23688601}
+  m_AnchorMax: {x: 0.9163056, y: 0.7253809}
+  m_AnchoredPosition: {x: 4.5, y: 757.5}
+  m_SizeDelta: {x: -197, y: -1506}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1850140288
 MonoBehaviour:
@@ -2917,7 +3145,7 @@ GameObject:
   - component: {fileID: 1929237261}
   - component: {fileID: 1929237260}
   m_Layer: 5
-  m_Name: Music Used (1)
+  m_Name: Sounds Used
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2937,10 +3165,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1897144615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: -500}
-  m_SizeDelta: {x: 1000, y: 1}
+  m_AnchorMin: {x: 0.085305564, y: 0}
+  m_AnchorMax: {x: 0.92538893, y: 0.3386477}
+  m_AnchoredPosition: {x: -1, y: 522.5}
+  m_SizeDelta: {x: -212, y: -1046}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1929237260
 MonoBehaviour:
@@ -2962,7 +3190,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: (SOUND EFFECTS USED)
+  m_text: Pixabay
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0bc748cd509847a4d8fe4e7d57c73eb9, type: 2}
   m_sharedMaterial: {fileID: 5239058938772647564, guid: 0bc748cd509847a4d8fe4e7d57c73eb9, type: 2}
@@ -3028,7 +3256,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -106.091125, y: 0, z: -103.57715, w: -1518.2888}
+  m_margin: {x: -106.091125, y: 0, z: -103.57715, w: -1063.2601}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -3050,3 +3278,4 @@ SceneRoots:
   - {fileID: 91466175}
   - {fileID: 1897144615}
   - {fileID: 1735368571}
+  - {fileID: 1786640037}

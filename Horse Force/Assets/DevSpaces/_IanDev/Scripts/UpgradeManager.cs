@@ -26,6 +26,10 @@ public class UpgradeManager : MonoBehaviour
     public TMP_Text atkUp_Text;
     public TMP_Text defUp_Text;
 
+    public AudioSource audioShop;
+    public AudioClip purchaseSuccess;
+    public AudioClip purchaseFail;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -58,10 +62,12 @@ public class UpgradeManager : MonoBehaviour
             // Update the player items
             PlayerPrefs.SetInt("money", money);
             PlayerPrefs.SetInt("health", healthUp);
+            audioShop.PlayOneShot(purchaseSuccess);
         }
         else
         {
             Debug.Log("You don't have enough money!");
+            audioShop.PlayOneShot(purchaseFail);
         }
     }
 
@@ -81,10 +87,12 @@ public class UpgradeManager : MonoBehaviour
             // Update the player items
             PlayerPrefs.SetInt("money", money);
             PlayerPrefs.SetInt("atk", atkUp);
+            audioShop.PlayOneShot(purchaseSuccess);
         }
         else
         {
             Debug.Log("You don't have enough money!");
+            audioShop.PlayOneShot(purchaseFail);
         }
     }
 
@@ -104,10 +112,12 @@ public class UpgradeManager : MonoBehaviour
             // Update the player items
             PlayerPrefs.SetInt("money", money);
             PlayerPrefs.SetInt("def", defUp);
+            audioShop.PlayOneShot(purchaseSuccess);
         }
         else
         {
             Debug.Log("You don't have enough money!");
+            audioShop.PlayOneShot(purchaseFail);
         }
     }
 }

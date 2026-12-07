@@ -13,13 +13,13 @@ public class MovingEnemy : MonoBehaviour
 
     // Initialize Variables
     public GameObject movingEnemy;
-    [SerializeField] private float y = 20f;
+    [SerializeField] private float y = 22.5f;
     [SerializeField] private float moveSpeed = 1f;
 
     // Update is called once per frame
     void Update()
     {
-        y = Mathf.PingPong(Time.time * moveSpeed, 1) + 20f;
+        y = Mathf.PingPong(Time.time * moveSpeed, 1) + 22.5f;
         movingEnemy.transform.position = new Vector3(0, y, 53.7f);
     }
 }

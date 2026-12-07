@@ -22,6 +22,10 @@ public class ShopManager : MonoBehaviour
     public TMP_Text multiplierItem_Text;
     public TMP_Text shieldItem_Text;
 
+    public AudioSource audioShop;
+    public AudioClip purchaseSuccess;
+    public AudioClip purchaseFail;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -53,10 +57,12 @@ public class ShopManager : MonoBehaviour
             // Update the player items
             PlayerPrefs.SetInt("money", money);
             PlayerPrefs.SetInt("healthPower", healthItem);
+            audioShop.PlayOneShot(purchaseSuccess);
         }
         else
         {
             Debug.Log("You Don't have enough money!");
+            audioShop.PlayOneShot(purchaseFail);
         }
     }
 
@@ -76,10 +82,13 @@ public class ShopManager : MonoBehaviour
             // Update the player items
             PlayerPrefs.SetInt("money", money);
             PlayerPrefs.SetInt("multPower", multiplierItem);
+
+            audioShop.PlayOneShot(purchaseSuccess);
         }
         else
         {
             Debug.Log("You Don't have enough money!");
+            audioShop.PlayOneShot(purchaseFail);
         }
     }
 
@@ -99,10 +108,12 @@ public class ShopManager : MonoBehaviour
             // Update the player items
             PlayerPrefs.SetInt("money", money);
             PlayerPrefs.SetInt("shieldPower", shieldItem);
+            audioShop.PlayOneShot(purchaseSuccess);
         }
         else
         {
             Debug.Log("You Don't have enough money!");
+            audioShop.PlayOneShot(purchaseFail);
         }
     }
 }
