@@ -80,7 +80,7 @@ public class GameManager : MonoBehaviour
         if(waveCounter != null)
         {
             //updates displayed text
-            waveCounter.text = "Wave " + currentWave;
+            waveCounter.text = "Wave: " + currentWave;
         }
     }
 
