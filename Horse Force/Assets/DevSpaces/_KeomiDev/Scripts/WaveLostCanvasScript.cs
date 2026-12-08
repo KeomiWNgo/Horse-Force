@@ -18,9 +18,9 @@ public class WaveLostCanvasScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        endScoreV.text = PlayerPrefs.GetInt("EndScore").ToString();
+        endScoreV.text = "FINAL SCORE: " + PlayerPrefs.GetInt("EndScore").ToString();
 
-        moneyV.text = PlayerPrefs.GetInt("money").ToString();
+        moneyV.text = "TOTAL MONEY: " + PlayerPrefs.GetInt("money").ToString();
 
     }
 }
