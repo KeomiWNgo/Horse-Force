@@ -68,7 +68,7 @@ public class AttackButton : MonoBehaviour
               atkTotal = atkTotal +board.tiles[i].number;
 
              }*/
-            atkTotal = board.ScoreCalc();
+            atkTotal = board.ScoreCalc() + attackMult;
             healAmount = atkTotal / 4;
             attackSound.Play();
             Debug.Log(atkTotal);
@@ -78,6 +78,7 @@ public class AttackButton : MonoBehaviour
             Projectile proj = Instantiate(ProjPrefab, transform);
             proj.SetDamage(atkTotal);
             health.currhealth += healAmount; // Heal health according to damage dealt
+            if (health.currhealth > health.maxhealth) health.currhealth = health.maxhealth;
             cooldown = 0;
         }
         EUpdateScore();
