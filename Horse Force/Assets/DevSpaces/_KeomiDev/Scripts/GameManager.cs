@@ -410,7 +410,7 @@ public class GameManager : MonoBehaviour
     public void UpdateMoney()
     {
 
-        money = endScore / 5;
+        money = endScore / 3;
     }
 
 
