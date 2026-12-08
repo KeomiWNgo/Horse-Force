@@ -266,7 +266,7 @@ public class Board : MonoBehaviour
         }
 
         elapsed = 0f;
-        duration0 = 0.1f;
+        duration0 = 0.15f;
 
         while (elapsed < duration0)
         {
@@ -275,7 +275,8 @@ public class Board : MonoBehaviour
 
             yield return null;
         }
-        
+
+        tiletochange.transform.localScale = start;
     }
 
 
@@ -283,7 +284,7 @@ public class Board : MonoBehaviour
     {
         waiting = true;
 
-        yield return new WaitForSeconds(0.25f);
+        yield return new WaitForSeconds(0.35f);
         
         waiting = false;
 
