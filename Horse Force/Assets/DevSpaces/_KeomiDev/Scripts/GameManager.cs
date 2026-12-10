@@ -45,7 +45,7 @@ public class GameManager : MonoBehaviour
     public Transform spawnPoint;
 
     public float timeBetweenWaves = 5f;
-    public float delayBetweenSpawns = 1.5f;
+    public float delayBetweenSpawns = 3f;
 
     private int currentWave = 1;
     private int enemiesPerWave = 5;

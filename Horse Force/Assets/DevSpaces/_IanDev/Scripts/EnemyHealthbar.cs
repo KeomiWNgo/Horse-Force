@@ -15,12 +15,20 @@ public class EnemyHealthbar : MonoBehaviour
     /// <param name="newEnemy"></param>
     public void SetEnemy(EnemyBehaviour newEnemy)
     {
+        // If there is no enemy, stop tracking health
+        if (newEnemy == null)
+        {
+            objHealth = null;
+            objHealthBar.value = 0;
+            return;
+        }
+
         objHealth = newEnemy;
 
-        //set slider max value to enemy max health
+        // Set slider max value to enemy max health
         objHealthBar.maxValue = objHealth.enemyMax;
 
-        //updates immediately
+        // Update immediately
         UpdateHealthBar();
     }
     private void Awake()
