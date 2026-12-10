@@ -45,6 +45,7 @@ public class GameManager : MonoBehaviour
     public Transform spawnPoint;
 
     public float timeBetweenWaves = 5f;
+    public float delayBetweenSpawns = 1.5f;
 
     private int currentWave = 1;
     private int enemiesPerWave = 5;
@@ -148,6 +149,8 @@ public class GameManager : MonoBehaviour
                 {
                     yield return null;//pauses coroutine until next frame so the game can keep running while we wait for it to die. helps if anim.
                 }
+
+                yield return new WaitForSeconds(delayBetweenSpawns);
             }
             Debug.Log("Wave " + currentWave + " Complete!");
 
